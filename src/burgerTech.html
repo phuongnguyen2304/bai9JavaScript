@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BurgerTech Kiosk</title>
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+            margin:0;
+            padding:30px;
+        }
+        .container{
+            width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h1 {
+            text-align: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input{
+            padding: 10px;
+            font-size: 16px;
+        }
+        button{
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        #checkoutBtn{
+            margin-top: 20px;
+            width: 100%;
+            background: green;
+            color: white;
+            border: none;
+        }
+        .deleteBtn{
+            background: red;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+        }
+        .hoverItem{
+            background: orange;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>BurgerTech Kiosk</h1>
+    <form id="orderForm">
+        <input type="text" id="foodName" placeholder="Tên món ăn" required>
+        <input type="number" id="foodPrice" placeholder="Giá tiền" required>
+        <button type="submit">Thêm vào giỏ</button>
+    </form>
+    <hr>
+    <ul id="cartList"></ul>
+    <h3>
+        Tổng tiền:
+        <span id="totalPrice">0</span>
+        VNĐ
+    </h3>
+    <button id="checkoutBtn">Thanh toán</button>
+</div>
+<script src="burgerTech.js"></script>
+
+</body>
+</html>
